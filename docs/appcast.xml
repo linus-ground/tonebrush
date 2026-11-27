@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Tonebrush 0.2.0</title>
+      <pubDate>Fri, 27 Nov 2026 17:06:26 GMT</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Figure guides for drawing practice: light construction lines of a figure or a face to draw over, on their own layer. 38 presets — standing men and women from the front, 45°, 90° and behind; walking, running, jumping, sitting, squatting, reaching, looking back and leaning; high, low, bird&#x27;s-eye and worm&#x27;s-eye camera angles with a ground grid; heads from the front, 45°, 90° and behind; and a sheet of 15 head angles.</li><li>Choose a guide right after making a new canvas, or any time from Canvas ▸ Figure Guide… (⌥⌘F). Pick skeleton lines, masses or both, the line color and the opacity.</li><li>The guide is saved with the drawing but left out of PNG, JPEG and PSD exports and of fill boundaries. Hide or delete its layer to remove it.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tonebrush/releases/download/v0.2.0/Tonebrush-0.2.0.dmg" length="1747346" type="application/octet-stream" sparkle:edSignature="Liw2XaAjrFMK1M8ZScqu+d5yEPhY6+GMs8QSY1pFLDQQqxDV2m1Shubn86P8E6Nmsy1kNeqnw1mD+j89XwOpAQ=="/>
+    </item>
+    <item>
       <title>Tonebrush 0.1.0</title>
       <pubDate>Fri, 27 Nov 2026 10:00:53 GMT</pubDate>
       <sparkle:version>1</sparkle:version>
