@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tonebrush update feed (Sparkle). Maintained by Distribution/release.sh; do not edit by hand. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tonebrush</title>
+    <link>https://linus-ground.github.io/tonebrush/appcast.xml</link>
+    <language>en</language>
+    <!-- New releases are inserted directly below this line. -->
+    <item>
+      <title>Tonebrush 0.1.0</title>
+      <pubDate>Fri, 27 Nov 2026 10:00:53 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>First release.</li><li>Drawing materials: 2H, HB, 2B and 6B pencils, charcoal, conté, G pen, fineliner, brush pen, marker, airbrushes, blending stump and finger, eraser and kneaded eraser, and a screentone brush. Save your own brushes.</li><li>Paper in five colors and four textures. Grainy media catch the paper&#x27;s tooth at light pressure and fill it in as you press harder.</li><li>Drawing aids: a floating reference image window, a grayscale view for checking values, thirds and grid guides, symmetry (mirror, four ways, radial) and one- and two-point perspective guides.</li><li>Croquis mode: timed poses from a folder of photos; every drawing is saved, and your current drawing comes back afterwards.</li><li>Coloring and screentone: clipping layers, seven blend modes, fills bounded by a reference layer, gradient tones and tone presets.</li><li>Lasso selections you can move, scale, rotate and flip; cut, copy and paste, including pictures from other apps.</li><li>Layers and folders, one document per tab, automatic saving of every open drawing, PNG, JPEG and PSD export, and timelapse recording.</li><li>Pen pressure from drawing tablets, with every input sample used.</li><li>Automatic update checks (once a day) with Sparkle; check manually from the Tonebrush menu or Settings.</li><li>Korean and English (choose in Settings).</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tonebrush/releases/download/v0.1.0/Tonebrush-0.1.0.dmg" length="1672626" type="application/octet-stream" sparkle:edSignature="OddlnyXj+ENq86pb6MTMMgFJZidGAuFNkT16B3u6bmm9PSheQepMLrD5kEPZfXh5HmfH4tfgXrslPAEKM+n5Cw=="/>
+    </item>
+  </channel>
+</rss>
