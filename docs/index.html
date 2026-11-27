@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tonebrush — drawing, dessin and croquis for Mac</title>
+<meta name="description" content="Tonebrush is a drawing app for Mac: pencils, charcoal, ink, paper texture, screentone, reference images and timed croquis.">
+<style>
+  :root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0a66d8; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#3d8bfd; --accent-fg:#fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 72px 20px 56px; }
+  img.icon { width: 96px; height: 96px; }
+  h1 { font-size: 34px; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-fg); text-decoration:none;
+         padding: 11px 22px; border-radius: 10px; font-weight: 600; }
+  .req { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 18px; margin: 44px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ol, ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  figure { margin: 0; }
+  .shot img { display: block; width: 100%; height: auto; }
+  .hero { margin: 36px 0 0; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+  figcaption { color: var(--muted); font-size: 14px; text-align: center; margin-top: 2px; }
+  @media (max-width: 520px) { .pair { grid-template-columns: 1fr; } }
+  footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>Tonebrush</h1>
+  <p class="lead">A drawing app for your Mac and pen tablet: sketching, value studies, timed croquis, and inking and toning in a comic style — with pencils, charcoal, ink, paper and screentone.</p>
+
+  <a class="btn" href="https://github.com/linus-ground/tonebrush/releases/latest">Download the latest version</a>
+  <p class="req">Requires a Mac with Apple silicon (M1 or later) and macOS 26 Tahoe or later. A pen tablet is recommended.</p>
+
+  <figure class="shot hero">
+    <picture>
+      <source srcset="images/materials-dark.png" media="(prefers-color-scheme: dark)">
+      <img src="images/materials-light.png" width="760" height="550"
+           alt="Tonebrush with strokes of 2H to 6B pencils, charcoal, conté, inks, a marker and an airbrush on ivory drawing paper, and the brush list in the inspector.">
+    </picture>
+  </figure>
+
+  <h2>Installation</h2>
+  <ol>
+    <li>Download <code>Tonebrush-x.y.z.dmg</code> from the release page and open it.</li>
+    <li>Drag Tonebrush into the Applications folder.</li>
+    <li>Launch Tonebrush from the Applications folder. Choose <strong>Help &gt; Keyboard Shortcuts</strong> for the full list of keys.</li>
+  </ol>
+
+  <h2>Updates</h2>
+  <p>Tonebrush checks for updates once a day. When a new version is available, choose <strong>Install Update</strong> and Tonebrush will download, verify, and install it, then relaunch.
+     You can also choose <strong>Tonebrush &gt; Check for Updates…</strong>. Your drawings and settings are preserved across updates.</p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Materials with sample strokes: 2H to 6B pencils, charcoal, conté, G pen, fineliner, brush pen, marker, airbrushes, blending stump, kneaded eraser and a screentone brush. Save your own</li>
+    <li>Paper in five colors and four textures; grainy media catch the paper's tooth at light pressure</li>
+    <li>A floating reference image window, a grayscale view for values, proportion guides, symmetry and perspective guides</li>
+    <li>Croquis mode: timed poses from a folder of photos, every drawing saved</li>
+    <li>Clipping layers, seven blend modes, fills bounded by the line art, dot, line and sand tones with gradients and presets</li>
+    <li>Lasso selections you can move, scale, rotate and flip; paste pictures from other apps</li>
+    <li>Layers and folders, documents in tabs, automatic saving of every open drawing, PNG, JPEG and PSD export, timelapse recording</li>
+    <li>Korean and English — choose the language in Settings</li>
+  </ul>
+  <div class="pair">
+    <figure class="shot">
+      <picture>
+        <source srcset="images/coloring-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="images/coloring-light.png" width="376" height="272" loading="lazy"
+             alt="A circle filled with color inside its line art, with a clipped shadow and glow, and a box with a gradient dot tone.">
+      </picture>
+      <figcaption>Clipping, blend modes and a gradient tone</figcaption>
+    </figure>
+    <figure class="shot">
+      <picture>
+        <source srcset="images/guides-dark.png" media="(prefers-color-scheme: dark)">
+        <img src="images/guides-light.png" width="376" height="272" loading="lazy"
+             alt="Strokes mirrored four ways around the center of the canvas, over two-point perspective guides.">
+      </picture>
+      <figcaption>Four-way symmetry over two-point perspective guides</figcaption>
+    </figure>
+  </div>
+
+  <h2>License</h2>
+  <p><a href="https://github.com/linus-ground/tonebrush/blob/main/LICENSE.md">PolyForm Noncommercial License 1.0.0</a>.
+     Tonebrush may be used and shared freely for noncommercial purposes. Commercial use is not permitted.</p>
+
+  <footer>Update feed: <a href="appcast.xml">appcast.xml</a> · <a href="https://github.com/linus-ground/tonebrush/releases">All releases</a></footer>
+</main>
+</body>
+</html>
