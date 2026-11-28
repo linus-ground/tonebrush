@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Tonebrush 0.3.0</title>
+      <pubDate>Sat, 28 Nov 2026 07:48:24 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>New doll style for figure guides: each body part is a smooth, solid piece with ball joints, like a ball-jointed drawing doll, and nearer parts hide the lines behind them. It is now the default; skeleton lines, masses or both are still available.</li><li>Proportions: realistic (8 heads for men, 7.5 for women), fashion (about 9–9.5 heads, long legs), manga (about 6 heads, with a manga face: big low-set eyes and a small pointed chin) and SD (about 2.5 heads).</li><li>A head-units scale beside standing figures and poses: a line and a number for every head height, down to the ground.</li><li>Picture guides: turn your own picture into a light guide to draw over — as drawing (keeps the tones of a sketch, the paper becomes transparent) or as photo (outlines only). Choose a file or a picture from Photos. Only the guide is kept, not the original picture.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tonebrush/releases/download/v0.3.0/Tonebrush-0.3.0.dmg" length="1763038" type="application/octet-stream" sparkle:edSignature="h86BecCZH4x0aexTsjpj2IdcXNOfYIUJYCk4nrIjUqeoDcG3rYzx7cxM/qjcns9NwKDywgw6fcynquMJhSRzAA=="/>
+    </item>
+    <item>
       <title>Tonebrush 0.2.0</title>
       <pubDate>Fri, 27 Nov 2026 17:06:26 GMT</pubDate>
       <sparkle:version>2</sparkle:version>
