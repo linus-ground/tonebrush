@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Tonebrush 0.4.0</title>
+      <pubDate>Sat, 28 Nov 2026 08:27:17 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>3D shading for figure guides, for studying light and shadow: the doll and the heads are lit as solid forms, with light tone on the side away from the light and shadows cast onto the figure, the chair and the ground.</li><li>Three ways to shade: smooth, three values (light, half-tone, shadow) and shadows only. The light can come from the upper left, upper right, above, either side, behind (rim light) or below.</li><li>The shading is a light tone in the guide colour under the lines, so it stays a guide: lower the guide&#x27;s opacity to make it lighter still.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tonebrush/releases/download/v0.4.0/Tonebrush-0.4.0.dmg" length="1779122" type="application/octet-stream" sparkle:edSignature="+mwKCdnBN7Y/6y/zCWT2KTRPt7mr8TdrI5d/Gqvn4XQ+FFWDJR+MhO01kJ+moA5IShmooGWaUdCJpl+UMPxTDg=="/>
+    </item>
+    <item>
       <title>Tonebrush 0.3.0</title>
       <pubDate>Sat, 28 Nov 2026 07:48:24 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
