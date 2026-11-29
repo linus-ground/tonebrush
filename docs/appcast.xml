@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Tonebrush 0.5.0</title>
+      <pubDate>Sun, 29 Nov 2026 13:46:10 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Fixed: Redo was unavailable right after Undo (in the menu and the toolbar) until something else changed.</li><li>For companion tablet apps on this Mac: Tonebrush now announces where the visible paper is on screen, so a tablet&#x27;s area can be mapped onto the canvas instead of the whole display, and it lists its commands (tools, undo and redo, brush size, zoom, rotate, layers and more) so tablet buttons can run them directly, including press-and-hold tools such as the hand, eraser and colour picker.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/tonebrush/releases/download/v0.5.0/Tonebrush-0.5.0.dmg" length="1787382" type="application/octet-stream" sparkle:edSignature="3cQsKAv2LZr6x/fbtbzcVs4v0bt2WPBPMPT/w/iY7el4ubpXZZYF0LMsT7e781HXaC4YGcGU9IWTCSHsZLamCg=="/>
+    </item>
+    <item>
       <title>Tonebrush 0.4.0</title>
       <pubDate>Sat, 28 Nov 2026 08:27:17 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
